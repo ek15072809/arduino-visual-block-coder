@@ -239,3 +239,7 @@ and attribution.
 - [pako](https://github.com/nodeca/pako)
 - [html2canvas](https://html2canvas.hertzen.com/)
 - The Arduino project and [`arduino-cli`](https://github.com/arduino/arduino-cli)
+
+## Author
+
+**ek15072809**
