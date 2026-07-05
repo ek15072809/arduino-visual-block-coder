@@ -1,0 +1,30 @@
+{
+  "name": "arduino-visual-block-coder",
+  "version": "1.0.0",
+  "description": "A Blockly-based visual programming editor that generates Arduino sketches in the browser, with an optional local server for compiling and uploading directly to a board.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "arduino",
+    "blockly",
+    "visual-programming",
+    "block-coding",
+    "education",
+    "serial-monitor"
+  ],
+  "author": "ek15072809",
+  "license": "MIT",
+  "dependencies": {
+    "body-parser": "^1.20.2",
+    "express": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ek15072809/arduino-visual-block-coder.git"
+  }
+}
